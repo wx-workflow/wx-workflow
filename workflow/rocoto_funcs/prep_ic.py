@@ -135,10 +135,13 @@ def prep_ic(xmlFile, expdir, do_ensemble=False, spinup_mode=0):
     if os.getenv('DO_CYC', 'FALSE').upper() == "FALSE":
         dependencies = ""
         if os.getenv('DO_IC_LBC', 'TRUE').upper() == "TRUE":
+            if do_ensemble:
+                icdep = f'\n    <metataskdep metatask="ic"/>'
+            else:
+                icdep = f'\n    <taskdep task="ic"/>'
             dependencies = f'''
   <dependency>
-  <and>{timedep}
-   <taskdep task="ic"/>
+  <and>{timedep}{icdep}
   </and>
   </dependency>'''
 
