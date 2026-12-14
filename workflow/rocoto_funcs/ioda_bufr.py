@@ -14,12 +14,13 @@ def ioda_bufr(xmlFile, expdir):
     OBSPATH = os.getenv("OBSPATH", 'OBSPATH_not_defined')
     dcObs = {
         'prepbufr': '@Y@m@d@H.rap.t@Hz.prepbufr.tm00',
-        'ztd': '@Y@m@d@H.rap.t@Hz.ztd.tm00',
-        'satwnd': '@Y@m@d@H.rap.t@Hz.satwnd.tm00',
-        'abi': '@Y@m@d@H.rap.t@Hz.gsrcsr.tm00',
-        'atms': '@Y@m@d@H.rap.t@Hz.atms.tm00',
-        'crisfs': '@Y@m@d@H.rap.t@Hz.crisf4.tm00',
-        'iasi': '@Y@m@d@H.rap.t@Hz.mtiasi.tm00',
+        'ztd': '@Y@m@d@H.rap.t@Hz.ztd.tm00.bufr_d',
+        'satwnd': '@Y@m@d@H.rap.t@Hz.satwnd.tm00.bufr_d',
+        'abi': '@Y@m@d@H.rap.t@Hz.gsrcsr.tm00.bufr_d',
+        'atms': '@Y@m@d@H.rap.t@Hz.atms.tm00.bufr_d',
+        'crisfs': '@Y@m@d@H.rap.t@Hz.crisf4.tm00.bufr_d',
+        'crsfdb': '@Y@m@d@H.rap.t@Hz.crsfdb.tm00.bufr_d',
+        'iasi': '@Y@m@d@H.rap.t@Hz.mtiasi.tm00.bufr_d',
     }
     #
     # update default dcObs with user input
@@ -39,6 +40,7 @@ def ioda_bufr(xmlFile, expdir):
         'FILE_ABI': f'<cyclestr>{dcObs["abi"]}</cyclestr>',
         'FILE_ATMS': f'<cyclestr>{dcObs["atms"]}</cyclestr>',
         'FILE_CRISFS': f'<cyclestr>{dcObs["crisfs"]}</cyclestr>',
+        'FILE_CRISFSDB': f'<cyclestr>{dcObs["crsfdb"]}</cyclestr>',
         'FILE_IASI': f'<cyclestr>{dcObs["iasi"]}</cyclestr>',
     }
 

@@ -13,6 +13,7 @@ cp "${OBSPATH}/${FILE_SATWND}" satwndbufr
 cp "${OBSPATH}/${FILE_ABI}" abibufr
 cp "${OBSPATH}/${FILE_ATMS}" atmsbufr
 cp "${OBSPATH}/${FILE_CRISFS}" crisfsbufr
+cp "${OBSPATH}/${FILE_CRISFSDB}" crsfdbbufr 
 cp "${OBSPATH}/${FILE_IASI}" iasibufr
 ${cpreq} "${EXECrrfs}"/bufr2ioda.x .
 ${cpreq} "${EXECrrfs}"/bufr2netcdf.x .
