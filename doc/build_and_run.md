@@ -1,13 +1,13 @@
 # 1. Build
 ```
 which git-lfs 2>/dev/null ||  module load git-lfs
-GIT_LFS_SKIP_SMUDGE=1 git clone -b rrfs-mpas-jedi --recursive https://github.com/NOAA-EMC/rrfs-workflow
-cd rrfs-workflow/sorc
+GIT_LFS_SKIP_SMUDGE=1 git clone -b rrfs-mpas-jedi --recursive https://github.com/NOAA-EMC/rrfs2-workflow
+cd rrfs2-workflow/sorc
 ./build.all
 ```
 Note: 
 1. The first command is to make sure `git-lfs` is loaded as it is required for cloning RDASApp
-2. `GIT_LFS_SKIP_SMUDGE=1` is to skip downloading git-lfs binary data used by JEDI ctests, which is NOT needed by rrfs-workflow.  
+2. `GIT_LFS_SKIP_SMUDGE=1` is to skip downloading git-lfs binary data used by JEDI ctests, which is NOT needed by rrfs2-workflow.  
    This will avoid intermittent RDASApp checkout failures when JCSDA repositories exceed their LFS budget.
 3. If you run cold start forecasts only and don't need data assimilation, run `./build.all noda`.
 
@@ -21,7 +21,7 @@ vi exp.conus12km # modify as needed; usually need to change OPSROOT, ACCOUNT, QU
 ```
 In retro runs, for simplicity, `OPSROOT` provides a top directory for `COMROOT`, `DATAROOT` and `EXPDIR`. But this is NOT a must and you may set them separately without a shared top directory.
     
-Refer to [this guide](https://github.com/NOAA-EMC/rrfs-workflow/wiki/deploy-a-realtime-run-in-Jet) for setting up realtime runs. Note: realtime runs under role accounts should be coordinated with the POC of each realtime run.
+Refer to [this guide](https://github.com/NOAA-EMC/rrfs2-workflow/wiki/deploy-a-realtime-run-in-Jet) for setting up realtime runs. Note: realtime runs under role accounts should be coordinated with the POC of each realtime run.
 
 ### 2.2 setup_rocoto.py
 ```
@@ -35,11 +35,11 @@ This Python script creates an experiment directory (i.e. `EXPDIR`), writes out a
 If the above source command fails to load a working Python environment, it usually means there is a module conflict. You may do `module purge` and/or start over from a clean terminal window.
        
 ### 2.3 run and monitor experiments
-Currently, rrfs-workflow supports the [`rocoto`](https://christopherwharrop.github.io/rocoto/) workflow management system. All tasks are defined in the `rrfs.xml` file under `EXPDIR`, which is created in the previous step.    
+Currently, rrfs2-workflow supports the [`rocoto`](https://christopherwharrop.github.io/rocoto/) workflow management system. All tasks are defined in the `rrfs.xml` file under `EXPDIR`, which is created in the previous step.    
 There are two ways to run `rrfs.xml` and monitor its progress. Use either one based on your preference.    
 
 #### 2.3.1 Use the `qrocoto` utilities (recommended for retro runs)
-The [`qrocoto`](https://github.com/RRFSx/qrocoto/wiki/qrocoto) utilities are included in rrfs-workflow and ready to use under `EXPDIR/qrocoto`.    
+The [`qrocoto`](https://github.com/RRFSx/qrocoto/wiki/qrocoto) utilities are included in rrfs2-workflow and ready to use under `EXPDIR/qrocoto`.    
 
 Go to `EXPDIR`,    
 (a) load the `qrocoto` module    
@@ -81,6 +81,6 @@ Run `scrontab -e` and add a scrontab entry similar to the following to run the e
 Note: An example scrontab entry is provided in the header comments of the `run_rocoto.sh` script.
 
 # 3. Others
-The workflow depends on the environmental variables. If your environment defines and exports rrfs-workflow-specific environmental variables in an unexpected way or your environment is corrupt, the setup step may fail or generate incorrect `rrfs.xml`. Starting from a fresh terminal or `module purge` usually solves the problem.
+The workflow depends on the environmental variables. If your environment defines and exports rrfs2-workflow-specific environmental variables in an unexpected way or your environment is corrupt, the setup step may fail or generate incorrect `rrfs.xml`. Starting from a fresh terminal or `module purge` usually solves the problem.
 
 
