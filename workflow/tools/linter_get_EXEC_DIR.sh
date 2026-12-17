@@ -12,10 +12,10 @@ case ${MACHINE} in
     EXEC_DIR=/scratch3/BMC/wrfruc/gge/Miniforge3/envs/pyDAmonitor/bin
     ;;
   orion)
-    EXEC_DIR=/work/noaa/zrtrr/gge/Miniforge3/envs/pyDAmonitor/bin
+    EXEC_DIR=/work3/noaa/zrtrr/gge/orion/Miniforge3/envs/pyDAmonitor/bin
     ;;
   hercules)
-    EXEC_DIR=/work/noaa/zrtrr/gge/hercules/Miniforge3/envs/pyDAmonitor/bin
+    EXEC_DIR=/work3/noaa/zrtrr/gge/hercules/Miniforge3/envs/pyDAmonitor/bin
     ;;
   derecho)
     EXEC_DIR=/glade/work/geguo/Miniforge3/envs/pyDAmonitor/bin

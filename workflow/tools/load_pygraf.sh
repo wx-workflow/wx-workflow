@@ -27,10 +27,10 @@ case ${MACHINE} in
     BASEDIR=/glade/work/geguo/Miniforge3
     ;;
   orion)
-    BASEDIR=/work/noaa/zrtrr/gge/Miniforge3
+    BASEDIR=/work3/noaa/zrtrr/gge/orion/Miniforge3
     ;;
   hercules)
-    BASEDIR=/work/noaa/zrtrr/gge/hercules/Miniforge3
+    BASEDIR=/work3/noaa/zrtrr/gge/hercules/Miniforge3
     ;;
   gaeac?)
     if [[ -d /gpfs/f5 ]]; then

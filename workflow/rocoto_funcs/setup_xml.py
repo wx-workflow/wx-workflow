@@ -224,9 +224,9 @@ def setup_xml(HOMErrfs, expdir):
     fPath = f"{expdir}/run_rocoto.sh"
     extra = ""
     if machine in ['orion']:
-        extra = "\nmodule use /work/noaa/zrtrr/gge/rocoto/modulefiles"
+        extra = "\nmodule use /work3/noaa/zrtrr/gge/rocoto/modulefiles"
     elif machine in ['hercules']:
-        extra = "\nmodule use /work/noaa/zrtrr/gge/hercules/rocoto/modulefiles"
+        extra = "\nmodule use /work3/noaa/zrtrr/gge/rocoto/modulefiles"
     elif machine in ['gaeac6']:
         extra = "\nmodule use /gpfs/f6/arfs-gsl/world-shared/gge/rocoto/modulefiles"
     elif machine in ['gaeac7']:
