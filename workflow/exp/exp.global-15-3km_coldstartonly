@@ -25,7 +25,7 @@ export DIAG_INTERVAL=3
 export MPASOUT_INTERVAL=none
 export POST_GROUP_TOT_NUM=1 # num of groups, the final group absorbs leftovers, the first group contains the extra f000h file
 
-export IC_OFFSET=6
+export IC_OFFSET=0
 #
 export RETRO_PERIOD="2024050600-2024050700"
 export COLDSTART_CYCS="00 12"   # cycles to cold start from external models
