@@ -77,7 +77,7 @@ if [[ "${MACHINE}" == "UNKNOWN" ]]; then
   elif [[ -d /glade/derecho ]]; then
     # We are on Derecho
     MACHINE=derecho
-  elif [[ -d /work ]]; then
+  elif [[ -d /work3 ]]; then
     # We are on MSU Orion or Hercules
     if [[ -d /apps/etc ]]; then
       # We are on Hercules

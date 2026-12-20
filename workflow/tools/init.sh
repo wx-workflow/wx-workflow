@@ -16,7 +16,7 @@ case ${MACHINE} in
     FIX_RRFS_LOCATION=/scratch4/BMC/rtrr/FIX_RRFS2
     ;;
   orion|hercules)
-    FIX_RRFS_LOCATION=/work/noaa/zrtrr/FIX_RRFS2
+    FIX_RRFS_LOCATION=/work3/noaa/zrtrr/FIX_RRFS2
     ;;
   derecho)
     FIX_RRFS_LOCATION=/glade/work/geguo/FIX_RRFS2

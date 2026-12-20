@@ -25,7 +25,7 @@ if [[ -d "${meshdir}" ]]; then
 fi
 
 # orion/hercules
-meshdir="/work/noaa/zrtrr/FIX_MESHES"
+meshdir="/work3/noaa/zrtrr/FIX_MESHES"
 if [[ -d "${meshdir}" ]]; then
   ln -snf "${meshdir}"/*km "${HOMErrfs}/fix"
 fi

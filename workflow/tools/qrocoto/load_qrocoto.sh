@@ -27,10 +27,10 @@ case ${MACHINE} in
     ROCOTOMODULE=/glade/work/geguo/rocoto/modulefiles
     ;;
   orion)
-    ROCOTOMODULE=/work/noaa/zrtrr/gge/rocoto/modulefiles
+    ROCOTOMODULE=/work3/noaa/zrtrr/gge/rocoto/modulefiles
     ;;
   hercules)
-    ROCOTOMODULE=/work/noaa/zrtrr/gge/hercules/rocoto/modulefiles
+    ROCOTOMODULE=/work3/noaa/zrtrr/gge/rocoto/modulefiles
     ;;
   gaeac?)
     if [[ -d /gpfs/f5 ]]; then

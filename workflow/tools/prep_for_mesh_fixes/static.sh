@@ -13,7 +13,7 @@ case ${MACHINE} in
     config_geog_data_path=/scratch3/BMC/wrfruc/mpas/WPS_GEOG/
     ;;
   orion|hercules)
-    config_geog_data_path=/work/noaa/zrtrr/WPS_GEOG
+    config_geog_data_path=/work3/noaa/zrtrr/WPS_GEOG
     ;;
   derecho)
     config_geog_data_path=/glade/work/geguo/WPS_GEOG
