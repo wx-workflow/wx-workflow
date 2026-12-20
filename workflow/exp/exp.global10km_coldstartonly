@@ -59,5 +59,7 @@ export CYCLETHROTTLE=1
 
 #export DO_GRAPHICS=true
 #export GRAPHICS_TILES="full"  #NE NC NW SE SC SW EastCO"
+#export GRAPHICS_ZIP=true
 #export GRAPHICS_MODEL="global_mpas"
+#export GRAPHICS_IMAGE_LIST="global_mpas.yml"
 #export NODES_GRAPHICS="<nodes>1:ppn=60</nodes>"
