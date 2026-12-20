@@ -27,7 +27,7 @@ export MPASOUT_INTERVAL=none
 export POST_GROUP_TOT_NUM=6 # num of groups, the final group absorbs leftovers, the first group contains the extra f000h file
 export MPASSIT_NAMELIST="namelist.mpassit.global"
 
-export IC_OFFSET=6
+export IC_OFFSET=0
 export LSM_SCHEME='sf_noah'  # sf_ruc, sf_noah, sf_noahmp
 #
 export RETRO_PERIOD="2024050600-2024050700"
